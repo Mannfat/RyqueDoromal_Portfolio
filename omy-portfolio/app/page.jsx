@@ -107,7 +107,7 @@ export default function () {
           <h2>Let’s build something.</h2>
           <p className="mute">Open to learning opportunities, internships and collaborations.</p>
           <a className="big" href={`mailto:${email}`}>{email}</a>
-          <ContactForm email={email} />
+          <ContactForm />
           <div className="soc" style={{ animation: 'none' }}>{socials.map(s => <a key={s.name} href={s.href}>{s.name}</a>)}</div>
         </div></section>
       </main>
